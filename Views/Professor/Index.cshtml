@@ -1,0 +1,38 @@
+@model List<Academico.Models.Professor>
+
+@{
+    ViewData["Title"] = "Professores";
+}
+
+<div class="d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-3 mb-4">
+    <div>
+        <h1 class="section-title mb-1">Professores</h1>
+        <p class="text-muted-strong mb-0">Docentes cadastrados por area, titulacao e regime de trabalho.</p>
+    </div>
+    <div class="d-flex gap-2">
+        <a class="btn btn-primary" asp-controller="Professor" asp-action="CriarProfessor">Cadastrar</a>
+        <a class="btn btn-outline-secondary" asp-controller="Professor" asp-action="AtualizarProfessor">Atualizar</a>
+    </div>
+</div>
+
+<div class="row g-3">
+    @foreach (var item in Model)
+    {
+        <div class="col-md-6 col-xl-4">
+            <div class="entity-card h-100">
+                <div class="d-flex gap-3 align-items-start">
+                    <div class="entity-icon">@item.Nome.FirstOrDefault()</div>
+                    <div>
+                        <h2 class="h5 mb-2">@item.Nome</h2>
+                        <p class="mb-1"><strong>SIAPE:</strong> @item.Siape</p>
+                        <p class="mb-1"><strong>Area:</strong> @item.Area</p>
+                        <p class="mb-1"><strong>Titulacao:</strong> @item.Titulacao</p>
+                        <p class="mb-1"><strong>Regime:</strong> @item.RegimeTrabalho</p>
+                        <p class="mb-3"><strong>E-mail:</strong> @item.Email</p>
+                        <a class="btn btn-sm btn-outline-danger" asp-action="ExcluirProfessor" asp-route-id="@item.Id">Excluir</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    }
+</div>

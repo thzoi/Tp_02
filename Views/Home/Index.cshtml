@@ -1,0 +1,42 @@
+@{
+    ViewData["Title"] = "Inicio";
+}
+
+<section class="hero mb-4">
+    <div>
+        <h1>Sistema Academico Institucional</h1>
+        <p>Gestao integrada de cursos, alunos, professores, disciplinas, turmas e matriculas em uma base academica renovada.</p>
+        @if (User.Identity?.IsAuthenticated == true)
+        {
+            <a class="btn btn-light mt-3" asp-controller="Aluno" asp-action="Index">Abrir painel</a>
+        }
+        else
+        {
+            <a class="btn btn-light mt-3" asp-controller="Auth" asp-action="Login">Entrar</a>
+        }
+    </div>
+</section>
+
+<div class="row g-4">
+    <div class="col-md-4">
+        <div class="entity-card h-100">
+            <div class="entity-icon mb-3">AL</div>
+            <h2 class="h5">Alunos</h2>
+            <p class="text-muted-strong mb-0">Cadastro discente com curso, semestre de ingresso, situacao e contato institucional.</p>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="entity-card h-100">
+            <div class="entity-icon mb-3">PR</div>
+            <h2 class="h5">Professores</h2>
+            <p class="text-muted-strong mb-0">Gestao docente por area, titulacao, regime de trabalho e identificacao SIAPE.</p>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="entity-card h-100">
+            <div class="entity-icon mb-3">DI</div>
+            <h2 class="h5">Disciplinas</h2>
+            <p class="text-muted-strong mb-0">Componentes vinculados a cursos, periodos, docentes e futuras turmas.</p>
+        </div>
+    </div>
+</div>

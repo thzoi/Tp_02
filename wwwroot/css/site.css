@@ -1,0 +1,169 @@
+:root {
+    --brand: #1f7a45;
+    --brand-2: #7acb8f;
+    --accent: #dff5df;
+    --surface: #ffffff;
+    --muted: #f0f8f1;
+    --text: #173024;
+    --line: #cfe8d2;
+}
+
+html {
+    min-height: 100%;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    color: var(--text);
+    background: linear-gradient(180deg, #ffffff 0%, #f1faf2 100%);
+    font-family: "Segoe UI", Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+}
+
+.app-header {
+    background: linear-gradient(90deg, var(--brand), #2f9d58);
+    box-shadow: 0 10px 30px rgba(31, 122, 69, 0.16);
+}
+
+.app-main {
+    flex: 1;
+    padding-top: 32px;
+    padding-bottom: 48px;
+}
+
+.app-footer {
+    color: #e9f8ec;
+    background: #14532d;
+    padding: 18px 0;
+    font-size: 0.92rem;
+}
+
+.hero {
+    color: #123620;
+    background:
+        linear-gradient(120deg, rgba(255, 255, 255, 0.94), rgba(223, 245, 223, 0.9)),
+        url("/images/campus-academico.svg") center/cover no-repeat;
+    border-radius: 8px;
+    padding: clamp(32px, 6vw, 72px);
+    min-height: 360px;
+    display: flex;
+    align-items: center;
+    border: 1px solid var(--line);
+    box-shadow: 0 18px 44px rgba(31, 122, 69, 0.12);
+}
+
+.hero h1 {
+    max-width: 760px;
+    font-size: clamp(2.2rem, 5vw, 4.25rem);
+    line-height: 1.02;
+    margin-bottom: 18px;
+}
+
+.hero p {
+    max-width: 680px;
+    font-size: 1.1rem;
+    color: #385c44;
+}
+
+.section-title {
+    font-weight: 700;
+    color: var(--brand);
+    margin-bottom: 18px;
+}
+
+.data-card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    box-shadow: 0 10px 24px rgba(31, 122, 69, 0.08);
+}
+
+.entity-card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 8px 20px rgba(31, 122, 69, 0.07);
+}
+
+.entity-icon {
+    width: 56px;
+    height: 56px;
+    border-radius: 8px;
+    display: grid;
+    place-items: center;
+    color: #ffffff;
+    font-weight: 700;
+    background: linear-gradient(135deg, var(--brand), #55b86f);
+}
+
+.form-panel {
+    max-width: 720px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 26px;
+    box-shadow: 0 10px 24px rgba(31, 122, 69, 0.08);
+}
+
+.form-group {
+    margin-bottom: 16px;
+}
+
+.form-group label {
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.login-shell {
+    max-width: 980px;
+    margin: 0 auto;
+}
+
+.login-panel {
+    background: var(--surface);
+    border-radius: 8px;
+    border: 1px solid var(--line);
+    box-shadow: 0 14px 32px rgba(31, 122, 69, 0.12);
+    overflow: hidden;
+}
+
+.login-aside {
+    color: #ffffff;
+    background:
+        linear-gradient(145deg, rgba(31, 122, 69, 0.98), rgba(85, 184, 111, 0.9)),
+        url("/images/campus-academico.svg") center/cover no-repeat;
+}
+
+.table {
+    vertical-align: middle;
+}
+
+.btn-primary {
+    color: #ffffff;
+    background-color: var(--brand);
+    border-color: var(--brand);
+}
+
+.btn-primary:hover {
+    background-color: #176b3b;
+    border-color: #176b3b;
+}
+
+.btn-light {
+    color: var(--brand);
+    background-color: #ffffff;
+    border-color: var(--line);
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--brand-2);
+    box-shadow: 0 0 0 0.2rem rgba(122, 203, 143, 0.25);
+}
+
+.text-muted-strong {
+    color: #54715d;
+}

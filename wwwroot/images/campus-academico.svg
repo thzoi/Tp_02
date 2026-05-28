@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" role="img" aria-label="Campus academico moderno">
+  <rect width="1200" height="700" fill="#12355b"/>
+  <path d="M0 520h1200v180H0z" fill="#0f2a43"/>
+  <path d="M120 440h360v120H120zM540 330h420v230H540z" fill="#dfeaf2"/>
+  <path d="M150 380h300l-150-90zM520 300h460L750 190z" fill="#f2b705"/>
+  <path d="M165 470h40v90h-40zM240 470h40v90h-40zM315 470h40v90h-40zM390 470h40v90h-40zM595 375h55v75h-55zM690 375h55v75h-55zM785 375h55v75h-55zM880 375h55v75h-55z" fill="#1f7a8c"/>
+  <path d="M70 580c120-70 230-70 350 0s230 70 350 0 230-70 360 0" fill="none" stroke="#2ec4b6" stroke-width="12" opacity=".65"/>
+</svg>
